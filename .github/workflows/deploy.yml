@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # 예약 글: 매일 한국 시간 오전 9시 10분에 다시 빌드해서 그날 날짜의 글을 올린다.
+  schedule:
+    - cron: '10 0 * * *'
 
 permissions:
   contents: read
