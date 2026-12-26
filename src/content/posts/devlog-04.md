@@ -3,6 +3,7 @@ title: "[DungeonRace 개발일지 #4] 만들던 방향을 갈아엎었습니다 
 description: "성장 수단으로 방치형 요소를 얹다 보니 게임이 이도 저도 아니게 됐습니다. 방치형을 걷어 내고 처음 모티브였던 육성과 레이스로 돌아간 이유, 그리고 그 과정에서 회사 시절 이해하지 못했던 일을 뒤늦게 이해하게 된 이야기를 적습니다."
 date: 2026-10-07
 category: gamedev
+game: dungeonrace
 tags: ["DungeonRace", "기획", "방향 전환", "Claude Code"]
 image: /posts/devlog-04/cover.png
 draft: false

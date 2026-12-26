@@ -3,6 +3,7 @@ title: "[kyk 개발일지 #1] 친구들끼리 할 방치형 RPG를 이틀 동안
 description: "던전 레이스를 다시 만들던 중에 친구가 일하면서 우리끼리 켜 둘 수 있는 게임이 있으면 좋겠다고 했습니다. 작업표시줄 위에 띄워 두는 방치형 RPG를 처음부터 만들면서 정한 원칙, 밸런스 봇, 그리고 화면 크기를 다시 줄인 과정을 적습니다."
 date: 2026-10-18
 category: gamedev
+game: kyk
 tags: ["kyk", "방치형", "기획", "밸런스", "Claude Code"]
 image: /posts/kyk-01/bar.png
 draft: false

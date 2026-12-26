@@ -3,6 +3,7 @@ title: "[DungeonRace 개발일지 #3] 좀비, 스켈레톤, 그리고 첫 보스
 description: "남은 일반 몬스터인 좀비와 스켈레톤, 첫 보스 고블린 대장을 도트로 만들고, 보스가 커서 생긴 겹침 문제를 풀려고 마지막 블록을 보스방으로 넓혔습니다."
 date: 2026-09-30
 category: gamedev
+game: dungeonrace
 tags: ["DungeonRace", "픽셀아트", "PixelLab", "보스"]
 image: /posts/devlog-03/cover.png
 draft: false

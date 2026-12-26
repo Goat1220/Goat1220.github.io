@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { CATEGORIES } from '../categories';
+import { labelOf, tagsOf } from '../games';
 
 interface Props {
   posts: CollectionEntry<'posts'>[];
@@ -20,9 +20,9 @@ const fmt = (d: Date) => d.toLocaleDateString('ko-KR', { year: 'numeric', month:
         <a class="post-card" href={`/posts/${post.id}/`}>
           <div class="meta">
             <time datetime={post.data.date.toISOString()}>{fmt(post.data.date)}</time>
-            {showCategory && <span class="category">{CATEGORIES[post.data.category].name}</span>}
+            {showCategory && <span class="category">{labelOf(post).name}</span>}
             {post.data.draft && <span class="draft-badge">초안</span>}
-            {post.data.tags.map((t) => <span class="tag">{t}</span>)}
+            {tagsOf(post).map((t) => <span class="tag">{t}</span>)}
           </div>
           <h2>{post.data.title}</h2>
           <p>{post.data.description}</p>

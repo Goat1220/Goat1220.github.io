@@ -3,6 +3,7 @@ title: "DungeonRace 도트 에셋 무료 공유 — 캐릭터 6종, 몬스터 11
 description: "DungeonRace를 만들면서 AI(PixelLab)로 만들고 손으로 고친 탑다운 도트 그림을 파일로 공유합니다. 출처만 적으면 개인·상업 프로젝트에 무료로 쓸 수 있어요."
 date: 2026-10-07
 category: gamedev
+game: dungeonrace
 tags: ["DungeonRace", "픽셀아트", "PixelLab", "무료 에셋"]
 image: /posts/pixel-assets-01/cover.png
 draft: false

@@ -3,6 +3,7 @@ title: "[kyk 개발일지 #2] 더 작게, 더 몰래: 작업표시줄 위를 달
 description: "팀 회의에서 봉고캣처럼 아주 작게 띄워 두는 초소형 모드를 넣기로 했습니다. 초소형 모드를 만들고, 작은 바를 다시 절반으로 줄이고, 아트 작업 전 기준점 빌드를 만든 과정을 적습니다."
 date: 2026-10-19
 category: gamedev
+game: kyk
 tags: ["kyk", "방치형", "기획", "UI", "Claude Code"]
 image: /posts/kyk-02/bar.png
 draft: false

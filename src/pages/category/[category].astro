@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import GameTabs from '../../components/GameTabs.astro';
 import PostList from '../../components/PostList.astro';
 import { CATEGORIES, CATEGORY_KEYS, type CategoryKey } from '../../categories';
 import { getPosts } from '../../posts';
@@ -19,5 +20,6 @@ const posts = (await getPosts()).filter((post) => post.data.category === categor
     <p>{description}</p>
   </section>
 
-  <PostList posts={posts} showCategory={false} />
+  {category === 'gamedev' && <GameTabs />}
+  <PostList posts={posts} showCategory={category === 'gamedev'} />
 </Base>

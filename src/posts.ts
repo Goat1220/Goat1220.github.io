@@ -7,5 +7,6 @@ import { getCollection } from 'astro:content';
 export async function getPosts() {
   const now = new Date();
   const posts = await getCollection('posts', ({ data }) => import.meta.env.DEV || (!data.draft && data.date <= now));
-  return posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+  // 같은 날 올린 글은 번호(파일 이름)가 큰 쪽이 먼저.
+  return posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf() || b.id.localeCompare(a.id));
 }

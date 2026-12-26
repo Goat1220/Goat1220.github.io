@@ -3,6 +3,7 @@ title: "[창가 친구들 개발일지 #3] 고양이 한 마리 걷게 하는 �
 description: "AI로 만든 걷기 동작이 왜 어색했는지, 반 걸음짜리 동작과 문워크와 절름발이를 하나씩 잡아 간 과정입니다."
 date: 2026-12-18
 category: gamedev
+game: pet
 tags: ["창가 친구들", "데스크톱 펫", "픽셀아트", "애니메이션", "PixelLab"]
 draft: false
 ---

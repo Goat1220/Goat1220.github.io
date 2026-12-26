@@ -3,6 +3,7 @@ title: "[kyk 개발일지 #4] 100시간짜리 밸런스를 하루 만에 맞추�
 description: "몬스터 기본 능력치를 새로 넣었다가 진행이 꽉 막히고, 시뮬레이터로 원인을 하나씩 찾아 목표 진행 시간에 맞추기까지의 기록. 그리고 기획자로서 든 씁쓸한 생각."
 date: 2026-10-24
 category: gamedev
+game: kyk
 tags: ["kyk", "방치형", "기획", "밸런스", "시뮬레이션", "Claude Code"]
 draft: false
 ---

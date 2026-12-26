@@ -1,0 +1,25 @@
+---
+import Base from '../../../layouts/Base.astro';
+import GameTabs from '../../../components/GameTabs.astro';
+import PostList from '../../../components/PostList.astro';
+import { GAMES, GAME_KEYS, type GameKey } from '../../../games';
+import { getPosts } from '../../../posts';
+
+export function getStaticPaths() {
+  return GAME_KEYS.map((game) => ({ params: { game } }));
+}
+
+const game = Astro.params.game as GameKey;
+const { name, description } = GAMES[game];
+const posts = (await getPosts()).filter((post) => post.data.game === game);
+---
+
+<Base title={`${name} 개발일지`} description={description}>
+  <section class="hero">
+    <h1>{name}</h1>
+    <p>{description}</p>
+  </section>
+
+  <GameTabs current={game} />
+  <PostList posts={posts} showCategory={false} />
+</Base>

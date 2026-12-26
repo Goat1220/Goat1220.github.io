@@ -3,6 +3,7 @@ title: "[kyk 개발일지 #3] 도트 UI로 갈아입고, 영웅을 골라 쓰게
 description: "임시 UI를 도트 UI로 바꾸고, PixelLab으로 뽑은 프레임을 작은 패널에 맞게 깎고, 글꼴과 배율을 정하고, 영웅 편성·펫·공격 모션까지 넣은 이틀의 기록입니다."
 date: 2026-10-22
 category: gamedev
+game: kyk
 tags: ["kyk", "방치형", "기획", "UI", "도트", "PixelLab", "Claude Code"]
 image: /posts/kyk-03/hero-panel.png
 draft: false

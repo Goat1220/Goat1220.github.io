@@ -3,6 +3,7 @@ title: "[kyk 개발일지 #5] 팀 피드백 16개를 하루에 반영하기"
 description: "팀원들이 테스트 빌드를 써 보고 보낸 피드백 16개. 기획자가 정해야 할 것과 그냥 고치면 되는 것을 나누고, 버그처럼 보이던 문제의 진짜 원인을 찾아 하루 만에 다음 빌드까지 올린 기록."
 date: 2026-11-05
 category: gamedev
+game: kyk
 tags: ["kyk", "방치형", "기획", "플레이테스트", "UI", "Claude Code"]
 draft: false
 ---

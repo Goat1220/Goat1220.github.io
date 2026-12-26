@@ -3,6 +3,7 @@ title: "기획만 해 두던 헥스 전략 보드게임을 웹으로 만들었�
 description: "방향이 있는 성벽과 기습으로 싸우는 3~4인 턴제 전략 보드게임 '헥스 컨퀘스트'를 기획서부터 플레이 가능한 웹 게임까지 만들었다. 정한 것과 안 정한 것을 나눠 적은 기획서, 승리 조건을 바꾼 이유, 봇 시뮬레이션으로 성 방어력을 정한 과정을 적는다."
 date: 2026-10-05
 category: gamedev
+game: boardgame
 tags: ["보드게임", "헥스 컨퀘스트", "기획", "밸런스", "Claude Code"]
 image: /posts/hex-conquest-01/cover.png
 draft: false

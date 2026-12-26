@@ -3,6 +3,7 @@ title: "[DungeonRace 개발일지 #2] 거미 다리 8개를 그리기까지 — 
 description: "색 네모였던 몬스터에 고블린, 오우거, 거대 거미 그림을 입혔습니다. AI가 다리를 6개, 10개로 그리고, 참고 자료까지 줬는데 엉뚱한 무기를 들려 주던 하루의 시행착오 기록."
 date: 2026-09-30
 category: gamedev
+game: dungeonrace
 tags: ["DungeonRace", "픽셀아트", "PixelLab", "시행착오"]
 image: /posts/devlog-02/cover.png
 draft: false

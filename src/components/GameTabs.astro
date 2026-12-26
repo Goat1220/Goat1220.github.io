@@ -1,0 +1,26 @@
+---
+import { GAMES, GAME_KEYS, type GameKey } from '../games';
+import { getPosts } from '../posts';
+
+interface Props {
+  current?: GameKey;
+}
+
+const { current } = Astro.props;
+const posts = (await getPosts()).filter((post) => post.data.category === 'gamedev');
+const tabs = [
+  { name: '전체', href: '/category/gamedev/', count: posts.length, active: !current },
+  ...GAME_KEYS.map((key) => ({
+    name: GAMES[key].name,
+    href: `/category/gamedev/${key}/`,
+    count: posts.filter((post) => post.data.game === key).length,
+    active: key === current,
+  })),
+];
+---
+
+<nav class="game-tabs" aria-label="게임별 개발일지">
+  {tabs.map((tab) => (
+    <a href={tab.href} aria-current={tab.active ? 'page' : undefined}>{tab.name} <span class="count">{tab.count}</span></a>
+  ))}
+</nav>

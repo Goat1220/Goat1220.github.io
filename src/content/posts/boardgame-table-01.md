@@ -3,6 +3,7 @@ title: "즐겁게 했던 보드게임을 AI와 함께 온라인 테이블로 만
 description: "룰이 많아 한 판이 한 시간을 넘기던 협력 보드게임을, 떨어져 사는 친구들과 하려고 규칙을 자동으로 처리해 주는 비공개 온라인 테이블로 만들었다. 만든 과정과 AI를 쓰면서 배운 것을 적는다."
 date: 2026-10-02
 category: gamedev
+game: boardgame
 tags: ["보드게임", "Claude Code", "웹", "자동화"]
 draft: false
 ---

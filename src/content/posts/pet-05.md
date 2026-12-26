@@ -3,6 +3,7 @@ title: "[창가 친구들 개발일지 #5] 고양이는 원래 저렇게 자나?
 description: "자는 모습 하나를 두고 꼬리를 다시 그리고, 숨 쉬는 방식을 네 번 고친 이야기입니다."
 date: 2026-12-20
 category: gamedev
+game: pet
 tags: ["창가 친구들", "데스크톱 펫", "픽셀아트", "애니메이션", "PixelLab"]
 draft: false
 ---

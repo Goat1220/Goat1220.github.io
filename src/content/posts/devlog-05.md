@@ -3,6 +3,7 @@ title: "[DungeonRace 개발일지 #5] 전투에 긴장감이 없었던 진짜 �
 description: "레이스 프로토타입의 전투가 밋밋했습니다. 이펙트나 사운드가 없어서라고 생각했는데, 따져 보니 싸우기 전에 결과를 이미 알 수 있어서였습니다. 모티브 게임의 스킬 발동 추첨을 가져오고, 그 위에 컷인과 이펙트, 체력바를 얹은 과정을 적습니다."
 date: 2026-10-12
 category: gamedev
+game: dungeonrace
 tags: ["DungeonRace", "기획", "전투", "연출", "Claude Code"]
 image: /posts/devlog-05/cover.png
 draft: false
